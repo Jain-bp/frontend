@@ -1,0 +1,26 @@
+import request from '@/utils/request'
+
+// 登录
+export const login = (data) => {
+  return request({
+    url: '/auth/login',
+    method: 'POST',
+    data
+  })
+}
+
+// 登出
+export const logout = () => {
+  return request({
+    url: '/auth/logout',
+    method: 'POST'
+  })
+}
+
+// 获取用户信息
+export const getUserInfo = () => {
+  return request({
+    url: '/auth/user-info',
+    method: 'GET'
+  })
+} 
